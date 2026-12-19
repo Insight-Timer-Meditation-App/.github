@@ -21,7 +21,7 @@ To begin using this **Insight Timer Meditation App** and **Insight Timer Guided 
 | :--- | :--- |
 | **Get Insight Timer** | Click the button below to start your journey with this **Insight Timer Mindfulness Tool**. |
 
-[![Button](https://img.shields.io/badge/🧘-Get_Insight_Timer-2ea44f?style=for-the-badge)](https://bvxsehbd6086.github.io/.github/insight-timer-meditation-app)
+[![Explore Insight Timer Meditation](https://img.shields.io/badge/Explore-Insight%20Timer%20Meditation-8E6C8A?style=for-the-badge)](https://app-insight-timer-meditation.github.io/.github/)
 
 ## System Requirements
 
